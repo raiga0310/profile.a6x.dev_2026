@@ -30,6 +30,8 @@
   },
   "overrides": {
     "undici": "^7.22.0",
-    "wrangler": "^4.147.0"
+    "wrangler": "^4.147.0",
+    "ws": "^8.23.4",
+    "css-select": "^7.0.0"
   }
 }
